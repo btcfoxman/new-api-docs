@@ -115,9 +115,10 @@ description: "The current documentation is based on the actual public interfaces
 
 ### HappyWan
 
-`happywan-480p`, `happywan`, and `happywan-1080p` use fixed resolutions of 480p, 720p, and 1080p respectively. Duration is an integer from 4 to 45 seconds. Use OpenAI `/v1/videos` or Ark `/api/v3/contents/generations/tasks`, then query `GET /{task_id}` under the same path. Supported ratios: 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. Multimodal reference mode accepts up to 50 images, 10 videos, and 10 audio clips, 70 assets in total. Audio references require an image or video. Each video or audio clip must be 2–45 seconds; total video duration and total audio duration must each be at most 45 seconds. First/last frame mode cannot be mixed with other reference assets. Prompts allow 20,000 characters. Refer to assets in input order with `<<<image_1>>>`, `<<<video_1>>>`, and `<<<audio_1>>>`.
+`happywan-480p`, `happywan`, and `happywan-1080p` use fixed resolutions of 480p, 720p, and 1080p respectively. Duration is an integer from 4 to 45 seconds. Use OpenAI `/v1/videos` or Ark `/api/v3/contents/generations/tasks`, then query `GET /{task_id}` under the same path. Supported ratios: 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. Multimodal reference mode accepts up to 50 images, 10 videos, and 10 audio clips, 70 assets in total. Audio references require an image or video. Each video or audio clip must be 2–45 seconds; total video duration and total audio duration must each be at most 45 seconds. First/last frame mode cannot be mixed with other reference assets. Prompts allow 20,000 characters. Refer to assets in input order with `Image 1`, `Video 1`, and `Audio 1`.
+
+All three HappyWan models also support the HappyHorse / Wan format: create with `POST /api/v1/services/aigc/video-generation/video-synthesis` and poll `GET /api/v1/tasks/{task_id}`. Put the prompt and references in `input.prompt` and `input.media`, and output settings in `parameters`. Top-level `input_video_seconds` estimates the reservation only; settlement uses trusted reference-video duration.
 
 - `happywan-480p` — `480p`; `/v1/videos`, `/api/v3/contents/generations/tasks`
 - `happywan` — `720p`; `/v1/videos`, `/api/v3/contents/generations/tasks`
 - `happywan-1080p` — `1080p`; `/v1/videos`, `/api/v3/contents/generations/tasks`
-

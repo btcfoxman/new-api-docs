@@ -17,3 +17,29 @@ generated: true
   "input_video_seconds": 0
 }
 ```
+
+### HappyWan
+
+Модели `happywan-480p`, `happywan` и `happywan-1080p` используют фиксированное разрешение 480p, 720p и 1080p соответственно. Длительность — целое число от 4 до 45 секунд. Отправляйте запрос через OpenAI `/v1/videos` или Ark `/api/v3/contents/generations/tasks`, затем проверяйте результат через `GET /{task_id}` по тому же пути. Соотношения сторон: 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. Мультимодальный режим принимает до 50 изображений, 10 видео и 10 аудиофрагментов, всего 70 материалов. Для аудиореференса также требуется изображение или видео. Каждый видео- или аудиофрагмент должен длиться 2–45 секунд; суммарная длительность каждой категории — не более 45 секунд. Режим первого и последнего кадра нельзя совмещать с другими референсами. Максимальная длина запроса — 20 000 символов. Ссылайтесь на материалы в порядке ввода: `Image 1`, `Video 1`, `Audio 1`.
+
+Все три модели HappyWan также поддерживают формат HappyHorse / Wan: создание через `POST /api/v1/services/aigc/video-generation/video-synthesis`, проверка через `GET /api/v1/tasks/{task_id}`. Текст и материалы задаются в `input.prompt` и `input.media`, параметры результата — в `parameters`. Поле верхнего уровня `input_video_seconds` служит только для предварительного списания; окончательная сумма определяется доверенной длительностью.
+
+```json
+{
+  "model": "happywan-480p",
+  "input_video_seconds": 6,
+  "prompt": "Animate the shapes in Image 1 using the motion in Video 1 and rhythm in Audio 1.",
+  "seconds": "4",
+  "resolution": "480p",
+  "aspect_ratio": "16:9",
+  "image_urls": [
+    "https://example.com/blocks.png"
+  ],
+  "video_urls": [
+    "https://example.com/motion.mp4"
+  ],
+  "audio_urls": [
+    "https://example.com/rhythm.wav"
+  ]
+}
+```

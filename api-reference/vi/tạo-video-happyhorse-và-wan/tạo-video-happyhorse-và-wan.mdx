@@ -17,3 +17,38 @@ Số giây không âm, không bắt buộc; chấp nhận số thập phân. Nh�
   "input_video_seconds": 0
 }
 ```
+
+### HappyWan
+
+`happywan-480p`, `happywan` và `happywan-1080p` lần lượt có độ phân giải cố định 480p, 720p và 1080p. Thời lượng là số nguyên từ 4 đến 45 giây. Gửi qua OpenAI `/v1/videos` hoặc Ark `/api/v3/contents/generations/tasks`, rồi truy vấn `GET /{task_id}` dưới cùng đường dẫn. Tỷ lệ hỗ trợ: 21:9, 16:9, 4:3, 1:1, 3:4, 9:16. Chế độ tham chiếu đa phương thức nhận tối đa 50 ảnh, 10 video và 10 đoạn âm thanh, tổng cộng 70 tư liệu. Tham chiếu âm thanh phải đi kèm ảnh hoặc video. Mỗi đoạn video hoặc âm thanh dài 2–45 giây; tổng thời lượng của từng loại không vượt quá 45 giây. Không kết hợp chế độ khung hình đầu/cuối với các tư liệu tham chiếu khác. Lời nhắc tối đa 20.000 ký tự. Dùng `Image 1`, `Video 1` và `Audio 1` để tham chiếu theo thứ tự đầu vào.
+
+Cả ba mô hình HappyWan cũng hỗ trợ định dạng HappyHorse / Wan: tạo bằng `POST /api/v1/services/aigc/video-generation/video-synthesis`, kiểm tra bằng `GET /api/v1/tasks/{task_id}`. Đặt lời nhắc và tư liệu trong `input.prompt`, `input.media`; cấu hình đầu ra trong `parameters`. Trường cấp cao nhất `input_video_seconds` chỉ ước tính khoản giữ trước; quyết toán dùng thời lượng video tham chiếu đáng tin cậy.
+
+```json
+{
+  "model": "happywan-480p",
+  "input_video_seconds": 6,
+  "input": {
+    "prompt": "Animate the shapes in Image 1 using the motion in Video 1 and rhythm in Audio 1.",
+    "media": [
+      {
+        "type": "reference_image",
+        "url": "https://example.com/blocks.png"
+      },
+      {
+        "type": "reference_video",
+        "url": "https://example.com/motion.mp4"
+      },
+      {
+        "type": "reference_audio",
+        "url": "https://example.com/rhythm.wav"
+      }
+    ]
+  },
+  "parameters": {
+    "resolution": "480P",
+    "ratio": "16:9",
+    "duration": 4
+  }
+}
+```
