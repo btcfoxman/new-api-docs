@@ -2146,13 +2146,51 @@
                     "size": "1920x1080"
                   }
                 },
-                "happywan_openai": {
-                  "summary": "HappyWan 图片、视频、音频参考",
+                "happywan_480p_openai": {
+                  "summary": "HappyWan 480p 图片、视频、音频参考",
                   "value": {
                     "model": "happywan-480p",
                     "prompt": "以 Image 1 的彩色积木为主体，参考 Video 1 的缓慢运动和 Audio 1 的柔和节奏。",
                     "seconds": "4",
                     "resolution": "480p",
+                    "aspect_ratio": "16:9",
+                    "image_urls": [
+                      "https://example.com/blocks.png"
+                    ],
+                    "video_urls": [
+                      "https://example.com/motion.mp4"
+                    ],
+                    "audio_urls": [
+                      "https://example.com/rhythm.wav"
+                    ]
+                  }
+                },
+                "happywan_720p_openai": {
+                  "summary": "HappyWan 720p 图片、视频、音频参考",
+                  "value": {
+                    "model": "happywan",
+                    "prompt": "以 Image 1 的彩色积木为主体，参考 Video 1 的缓慢运动和 Audio 1 的柔和节奏。",
+                    "seconds": "4",
+                    "resolution": "720p",
+                    "aspect_ratio": "16:9",
+                    "image_urls": [
+                      "https://example.com/blocks.png"
+                    ],
+                    "video_urls": [
+                      "https://example.com/motion.mp4"
+                    ],
+                    "audio_urls": [
+                      "https://example.com/rhythm.wav"
+                    ]
+                  }
+                },
+                "happywan_1080p_openai": {
+                  "summary": "HappyWan 1080p 图片、视频、音频参考",
+                  "value": {
+                    "model": "happywan-1080p",
+                    "prompt": "以 Image 1 的彩色积木为主体，参考 Video 1 的缓慢运动和 Audio 1 的柔和节奏。",
+                    "seconds": "4",
+                    "resolution": "1080p",
                     "aspect_ratio": "16:9",
                     "image_urls": [
                       "https://example.com/blocks.png"
@@ -6051,12 +6089,84 @@
                     "ratio": "16:9"
                   }
                 },
-                "happywan_seedance": {
-                  "summary": "HappyWan 图片、视频、音频参考",
+                "happywan_480p_seedance": {
+                  "summary": "HappyWan 480p 图片、视频、音频参考",
                   "value": {
                     "model": "happywan-480p",
                     "duration": 4,
                     "resolution": "480p",
+                    "ratio": "16:9",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "以 Image 1 的彩色积木为主体，参考 Video 1 的缓慢运动和 Audio 1 的柔和节奏。"
+                      },
+                      {
+                        "type": "image_url",
+                        "image_url": {
+                          "url": "https://example.com/blocks.png"
+                        },
+                        "role": "reference_image"
+                      },
+                      {
+                        "type": "video_url",
+                        "video_url": {
+                          "url": "https://example.com/motion.mp4"
+                        },
+                        "role": "reference_video"
+                      },
+                      {
+                        "type": "audio_url",
+                        "audio_url": {
+                          "url": "https://example.com/rhythm.wav"
+                        },
+                        "role": "reference_audio"
+                      }
+                    ]
+                  }
+                },
+                "happywan_720p_seedance": {
+                  "summary": "HappyWan 720p 图片、视频、音频参考",
+                  "value": {
+                    "model": "happywan",
+                    "duration": 4,
+                    "resolution": "720p",
+                    "ratio": "16:9",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "以 Image 1 的彩色积木为主体，参考 Video 1 的缓慢运动和 Audio 1 的柔和节奏。"
+                      },
+                      {
+                        "type": "image_url",
+                        "image_url": {
+                          "url": "https://example.com/blocks.png"
+                        },
+                        "role": "reference_image"
+                      },
+                      {
+                        "type": "video_url",
+                        "video_url": {
+                          "url": "https://example.com/motion.mp4"
+                        },
+                        "role": "reference_video"
+                      },
+                      {
+                        "type": "audio_url",
+                        "audio_url": {
+                          "url": "https://example.com/rhythm.wav"
+                        },
+                        "role": "reference_audio"
+                      }
+                    ]
+                  }
+                },
+                "happywan_1080p_seedance": {
+                  "summary": "HappyWan 1080p 图片、视频、音频参考",
+                  "value": {
+                    "model": "happywan-1080p",
+                    "duration": 4,
+                    "resolution": "1080p",
                     "ratio": "16:9",
                     "content": [
                       {

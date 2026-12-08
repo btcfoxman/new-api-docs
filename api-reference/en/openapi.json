@@ -2146,13 +2146,51 @@
                     "size": "1920x1080"
                   }
                 },
-                "happywan_openai": {
+                "happywan_480p_openai": {
                   "summary": "happywan-480p",
                   "value": {
                     "model": "happywan-480p",
                     "prompt": "Animate the supplied shapes with gentle motion and a soft rhythm.",
                     "seconds": "4",
                     "resolution": "480p",
+                    "aspect_ratio": "16:9",
+                    "image_urls": [
+                      "https://example.com/blocks.png"
+                    ],
+                    "video_urls": [
+                      "https://example.com/motion.mp4"
+                    ],
+                    "audio_urls": [
+                      "https://example.com/rhythm.wav"
+                    ]
+                  }
+                },
+                "happywan_720p_openai": {
+                  "summary": "happywan",
+                  "value": {
+                    "model": "happywan",
+                    "prompt": "Animate the supplied shapes with gentle motion and a soft rhythm.",
+                    "seconds": "4",
+                    "resolution": "720p",
+                    "aspect_ratio": "16:9",
+                    "image_urls": [
+                      "https://example.com/blocks.png"
+                    ],
+                    "video_urls": [
+                      "https://example.com/motion.mp4"
+                    ],
+                    "audio_urls": [
+                      "https://example.com/rhythm.wav"
+                    ]
+                  }
+                },
+                "happywan_1080p_openai": {
+                  "summary": "happywan-1080p",
+                  "value": {
+                    "model": "happywan-1080p",
+                    "prompt": "Animate the supplied shapes with gentle motion and a soft rhythm.",
+                    "seconds": "4",
+                    "resolution": "1080p",
                     "aspect_ratio": "16:9",
                     "image_urls": [
                       "https://example.com/blocks.png"
@@ -6051,12 +6089,84 @@
                     "ratio": "16:9"
                   }
                 },
-                "happywan_seedance": {
+                "happywan_480p_seedance": {
                   "summary": "happywan-480p",
                   "value": {
                     "model": "happywan-480p",
                     "duration": 4,
                     "resolution": "480p",
+                    "ratio": "16:9",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Animate the supplied shapes with gentle motion and a soft rhythm."
+                      },
+                      {
+                        "type": "image_url",
+                        "image_url": {
+                          "url": "https://example.com/blocks.png"
+                        },
+                        "role": "reference_image"
+                      },
+                      {
+                        "type": "video_url",
+                        "video_url": {
+                          "url": "https://example.com/motion.mp4"
+                        },
+                        "role": "reference_video"
+                      },
+                      {
+                        "type": "audio_url",
+                        "audio_url": {
+                          "url": "https://example.com/rhythm.wav"
+                        },
+                        "role": "reference_audio"
+                      }
+                    ]
+                  }
+                },
+                "happywan_720p_seedance": {
+                  "summary": "happywan",
+                  "value": {
+                    "model": "happywan",
+                    "duration": 4,
+                    "resolution": "720p",
+                    "ratio": "16:9",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Animate the supplied shapes with gentle motion and a soft rhythm."
+                      },
+                      {
+                        "type": "image_url",
+                        "image_url": {
+                          "url": "https://example.com/blocks.png"
+                        },
+                        "role": "reference_image"
+                      },
+                      {
+                        "type": "video_url",
+                        "video_url": {
+                          "url": "https://example.com/motion.mp4"
+                        },
+                        "role": "reference_video"
+                      },
+                      {
+                        "type": "audio_url",
+                        "audio_url": {
+                          "url": "https://example.com/rhythm.wav"
+                        },
+                        "role": "reference_audio"
+                      }
+                    ]
+                  }
+                },
+                "happywan_1080p_seedance": {
+                  "summary": "happywan-1080p",
+                  "value": {
+                    "model": "happywan-1080p",
+                    "duration": 4,
+                    "resolution": "1080p",
                     "ratio": "16:9",
                     "content": [
                       {
