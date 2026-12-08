@@ -312,3 +312,12 @@ Vidu Q4：`vidu-q4` は 720p 固定、`vidu-q4-540p` は 540p 固定で、3～16
 
 
 料金情報については、[料金ページ](https://aiid.edu.kg/pricing) をご覧ください。
+
+### HappyWan
+
+`happywan-480p`、`happywan`、`happywan-1080p` の解像度は、それぞれ 480p、720p、1080p に固定されています。生成時間は 4～45 秒の整数です。OpenAI `/v1/videos` または Ark `/api/v3/contents/generations/tasks` で送信し、同じパスの `GET /{task_id}` で確認します。対応比率：21:9、16:9、4:3、1:1、3:4、9:16。マルチモーダル参照は画像 50 枚、動画 10 本、音声 10 本、合計 70 素材までです。音声参照には画像または動画が必要です。動画・音声は各 2～45 秒で、それぞれの合計も 45 秒以内にしてください。最初と最後のフレームを指定するモードでは、他の参照素材を併用できません。プロンプトは 20,000 文字までです。入力順に `<<<image_1>>>`、`<<<video_1>>>`、`<<<audio_1>>>` で素材を参照できます。
+
+- `happywan-480p` — `480p`; `/v1/videos`, `/api/v3/contents/generations/tasks`
+- `happywan` — `720p`; `/v1/videos`, `/api/v3/contents/generations/tasks`
+- `happywan-1080p` — `1080p`; `/v1/videos`, `/api/v3/contents/generations/tasks`
+
