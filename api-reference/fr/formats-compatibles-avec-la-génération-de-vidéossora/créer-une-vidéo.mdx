@@ -3,3 +3,17 @@ title: "Créer une vidéo"
 openapi: "/api-reference/fr/openapi.json POST /v1/videos"
 generated: true
 ---
+
+### Durée estimée des vidéos de référence
+
+`input_video_seconds`
+
+Nombre facultatif de secondes, positif ou nul ; les décimales sont acceptées. Indiquez la durée totale estimée des vidéos de référence, sans dépasser la limite du modèle. Cette valeur sert uniquement à estimer la réservation initiale, jamais à établir le montant final. La valeur explicite 0 réserve zéro seconde de référence, sans supprimer les vidéos transmises. Après réussite, le règlement utilise la durée totale vérifiée par le serveur ou fournie par un justificatif fiable ; tout excédent est remboursé et tout manque est prélevé. Si des vidéos sont présentes et que le champ est absent, la durée maximale de référence du modèle est réservée. Sans vidéo de référence, aucune durée n'est ajoutée. Ce mécanisme s'applique uniquement si la facturation des vidéos de référence est activée pour le modèle et le groupe sélectionnés ; sinon la tarification existante reste inchangée.
+
+Placez le champ à la racine du corps de la requête, au même niveau que model. Exemple : référence de six secondes, sortie de quatre secondes et input_video_seconds: 0. La réservation estime zéro seconde de référence, mais le règlement utilise les six secondes fiables. N'incluez pas la durée des images ou de l'audio.
+
+```json
+{
+  "input_video_seconds": 0
+}
+```

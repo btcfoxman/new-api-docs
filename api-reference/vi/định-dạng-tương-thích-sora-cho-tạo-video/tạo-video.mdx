@@ -3,3 +3,17 @@ title: "Tạo video"
 openapi: "/api-reference/vi/openapi.json POST /v1/videos"
 generated: true
 ---
+
+### Thời lượng video tham chiếu ước tính
+
+`input_video_seconds`
+
+Số giây không âm, không bắt buộc; chấp nhận số thập phân. Nhập tổng thời lượng ước tính của mọi video tham chiếu trong giới hạn của mô hình. Giá trị chỉ dùng để ước tính khoản giữ trước, không làm căn cứ tính phí cuối cùng. Giá trị 0 được truyền rõ ràng giữ trước cho 0 giây tham chiếu nhưng vẫn chuyển các video bình thường. Khi thành công, quyết toán dùng tổng thời lượng đã được máy chủ xác minh hoặc nhận từ xác nhận đáng tin cậy; hoàn phần dư hoặc thu thêm phần thiếu. Nếu có video tham chiếu nhưng bỏ qua trường này, hệ thống giữ trước theo thời lượng tham chiếu tối đa của mô hình. Không có video thì không cộng thời lượng tham chiếu. Chỉ áp dụng khi mô hình và nhóm đã bật tính phí thời lượng video tham chiếu; nếu không, cách tính phí hiện có được giữ nguyên.
+
+Đặt trường ở cấp cao nhất của nội dung yêu cầu, cùng cấp với model. Ví dụ: video tham chiếu 6 giây, đầu ra 4 giây và input_video_seconds: 0 chỉ ước tính ban đầu 0 giây tham chiếu; quyết toán vẫn dùng 6 giây đáng tin cậy. Không tính thời lượng ảnh hoặc âm thanh vào trường này.
+
+```json
+{
+  "input_video_seconds": 0
+}
+```

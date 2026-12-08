@@ -3,3 +3,17 @@ title: "Create video"
 openapi: "/api-reference/en/openapi.json POST /v1/videos"
 generated: true
 ---
+
+### Reference video duration estimate
+
+`input_video_seconds`
+
+Optional non-negative number of seconds; fractions are allowed. Supply the estimated total duration of all reference videos, within the model's reference-video duration limit. This value is used only to estimate the initial reservation, never as evidence for the final charge. An explicit 0 reserves zero reference-video seconds, but still forwards the video assets. On success, settlement uses the total reference-video duration verified by the server or supplied in a trusted receipt, refunding excess or collecting any shortfall. If reference videos are present and this field is omitted, the model's maximum supported reference-video duration is reserved. With no reference video, no reference duration is added. This applies only when reference-video duration billing is enabled for the selected model and group; otherwise existing pricing is unchanged.
+
+Put this field at the top level of the request body, alongside model. Example: with a six-second reference video and four-second output, input_video_seconds: 0 estimates zero reference seconds initially; settlement still uses the trusted six reference seconds. Do not include image or audio duration in this field.
+
+```json
+{
+  "input_video_seconds": 0
+}
+```
