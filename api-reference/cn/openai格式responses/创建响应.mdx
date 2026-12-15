@@ -3,3 +3,42 @@ title: "创建响应 (OpenAI Responses API)"
 openapi: "/api-reference/cn/openapi.json POST /v1/responses"
 generated: true
 ---
+
+{/* december-models:start */}
+
+### MJ V8.2
+
+MJ V8.2 支持同步 POST /v1/images/generations、POST /v1/images/edits，以及异步 POST /v1/responses；异步任务使用 GET /v1/responses/{response_id} 查询。每次固定返回四张独立图片链接；未传 n 默认 4，显式非 4 拒绝。其他图片模型仍默认并固定 n=1。参考图最多 20 张，提示词最多 1,024 字符，支持 1K/2K；默认画幅 1:1。quality 支持 low、medium、high、xhigh，默认 xhigh。所有四张结果完成后才返回成功。
+
+`mj-v8.2`
+
+`POST /v1/images/generations` · `POST /v1/images/edits` · `POST /v1/responses`
+
+`GET /v1/responses/{response_id}`
+
+```json
+{
+  "model": "mj-v8.2",
+  "n": 4,
+  "ratio": "1:1",
+  "input": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "四种简洁的几何海报构图"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "type": "image_generation"
+    }
+  ],
+  "background": true
+}
+```
+
+{/* december-models:end */}

@@ -3,3 +3,29 @@ title: "Modifier l’image (compatible avec OpenAI Dall-E)"
 openapi: "/api-reference/fr/openapi.json POST /v1/images/edits"
 generated: true
 ---
+
+{/* december-models:start */}
+
+### MJ V8.2
+
+Exactement quatre images indépendantes par requête. n vaut 4 par défaut ; toute autre valeur explicite est refusée. Les autres modèles restent à n=1. Jusqu’à 20 images de référence et 1 024 caractères ; sortie 1K/2K, format par défaut 1:1. quality : low, medium, high, xhigh ; défaut xhigh. Le succès exige les quatre résultats.
+
+`mj-v8.2`
+
+`POST /v1/images/generations` · `POST /v1/images/edits` · `POST /v1/responses`
+
+`GET /v1/responses/{response_id}`
+
+```json
+{
+  "model": "mj-v8.2",
+  "prompt": "Colorful shapes in soft studio lighting",
+  "n": 4,
+  "ratio": "1:1",
+  "image_urls": [
+    "https://example.com/reference.png"
+  ]
+}
+```
+
+{/* december-models:end */}

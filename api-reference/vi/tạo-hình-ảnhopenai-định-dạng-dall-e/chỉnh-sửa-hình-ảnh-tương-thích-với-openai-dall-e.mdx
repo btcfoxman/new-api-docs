@@ -3,3 +3,29 @@ title: "Chỉnh sửa hình ảnh (tương thích với OpenAI Dall-E)"
 openapi: "/api-reference/vi/openapi.json POST /v1/images/edits"
 generated: true
 ---
+
+{/* december-models:start */}
+
+### MJ V8.2
+
+Mỗi yêu cầu trả đúng bốn ảnh độc lập. Không truyền n thì mặc định 4; giá trị tường minh khác 4 bị từ chối. Các mô hình ảnh khác vẫn cố định n=1. Tối đa 20 ảnh tham chiếu, 1.024 ký tự; 1K/2K, tỷ lệ mặc định 1:1. quality: low, medium, high, xhigh; mặc định xhigh. Chỉ trả thành công khi đủ cả bốn ảnh.
+
+`mj-v8.2`
+
+`POST /v1/images/generations` · `POST /v1/images/edits` · `POST /v1/responses`
+
+`GET /v1/responses/{response_id}`
+
+```json
+{
+  "model": "mj-v8.2",
+  "prompt": "Colorful shapes in soft studio lighting",
+  "n": 4,
+  "ratio": "1:1",
+  "image_urls": [
+    "https://example.com/reference.png"
+  ]
+}
+```
+
+{/* december-models:end */}

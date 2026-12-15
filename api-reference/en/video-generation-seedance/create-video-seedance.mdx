@@ -60,3 +60,84 @@ All three HappyWan models also support the HappyHorse / Wan format: create with 
   ]
 }
 ```
+
+{/* december-models:start */}
+
+### PixVerse V7
+
+Fixed resolutions: 480p, 720p, 1080p and 2K. Integer output duration: 4–60 seconds. Omitted mode selects t2v without references and reference_material with references. Maximum: 30 images, 5 videos and 5 audio clips. Audio requires an image or video. Aggregate video duration and aggregate audio duration must each be 3–30 seconds when supplied. Explicit i2v accepts one first frame; first/last pairs are unsupported. Prompt limit: 20,000 characters. input_video_seconds is an estimate; final usage uses server-verified reference-video duration.
+
+`pixverse-v7-480p`, `pixverse-v7`, `pixverse-v7-1080p`, `pixverse-v7-2k`
+
+`POST /v1/videos` · `POST /api/v3/contents/generations/tasks`
+
+`GET /v1/videos/{task_id}` · `GET /api/v3/contents/generations/tasks/{task_id}`
+
+`21:9` · `16:9` · `4:3` · `1:1` · `3:4` · `9:16` · `3:2` · `2:3`
+
+```json
+{
+  "model": "pixverse-v7-480p",
+  "duration": 4,
+  "input_video_seconds": 3,
+  "content": [
+    {
+      "type": "text",
+      "text": "Colorful shapes in soft studio lighting"
+    },
+    {
+      "type": "image_url",
+      "image_url": {
+        "url": "https://example.com/blocks.png"
+      }
+    },
+    {
+      "type": "video_url",
+      "video_url": {
+        "url": "https://example.com/motion.mp4"
+      }
+    },
+    {
+      "type": "audio_url",
+      "audio_url": {
+        "url": "https://example.com/rhythm.wav"
+      }
+    }
+  ],
+  "ratio": "16:9"
+}
+```
+
+### Kling 4.5 Preview
+
+480p preview or 1080p; integer output duration: 4–45 seconds. With mode omitted: zero images means text-to-video, one means first frame, two means first/last frames. More than two images, video/audio references and explicit omni reference requests are rejected. Modes: t2v, i2v, i2v_first_last. Kling 4.0 retains its default omni reference behavior. Prompt limit: 22,000 characters.
+
+`kling-pre-4.5-480p`, `kling-pre-4.5-1080p`
+
+`POST /v1/videos` · `POST /api/v3/contents/generations/tasks`
+
+`GET /v1/videos/{task_id}` · `GET /api/v3/contents/generations/tasks/{task_id}`
+
+`21:9` · `16:9` · `4:3` · `1:1` · `3:4` · `9:16`
+
+```json
+{
+  "model": "kling-pre-4.5-480p",
+  "duration": 4,
+  "content": [
+    {
+      "type": "text",
+      "text": "Colorful shapes in soft studio lighting"
+    },
+    {
+      "type": "image_url",
+      "image_url": {
+        "url": "https://example.com/blocks.png"
+      }
+    }
+  ],
+  "ratio": "16:9"
+}
+```
+
+{/* december-models:end */}

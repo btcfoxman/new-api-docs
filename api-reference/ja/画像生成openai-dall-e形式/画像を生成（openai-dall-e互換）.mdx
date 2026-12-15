@@ -3,3 +3,26 @@ title: "画像を生成（OpenAI Dall-E互換）"
 openapi: "/api-reference/ja/openapi.json POST /v1/images/generations"
 generated: true
 ---
+
+{/* december-models:start */}
+
+### MJ V8.2
+
+1 回につき独立した画像を必ず 4 枚返します。n 省略時は 4、4 以外の明示指定は拒否。他の画像モデルは n=1 のままです。参照画像 20 枚、プロンプト 1,024 文字まで。1K/2K、既定の比率は 1:1。quality は low、medium、high、xhigh、既定は xhigh。4 枚すべての完了後に成功を返します。
+
+`mj-v8.2`
+
+`POST /v1/images/generations` · `POST /v1/images/edits` · `POST /v1/responses`
+
+`GET /v1/responses/{response_id}`
+
+```json
+{
+  "model": "mj-v8.2",
+  "prompt": "Colorful shapes in soft studio lighting",
+  "n": 4,
+  "ratio": "1:1"
+}
+```
+
+{/* december-models:end */}

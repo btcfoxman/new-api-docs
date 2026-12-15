@@ -3,3 +3,29 @@ title: "編輯圖像（OpenAI Dall-E 相容）"
 openapi: "/api-reference/zh-tw/openapi.json POST /v1/images/edits"
 generated: true
 ---
+
+{/* december-models:start */}
+
+### MJ V8.2
+
+每次固定四張獨立圖片；未傳 n 預設 4，明確傳非 4 則拒絕。其他圖片模型仍固定 n=1。最多 20 張參考圖、1,024 字元提示詞；支援 1K/2K，預設比例 1:1。quality：low、medium、high、xhigh，預設 xhigh。四張結果全部完成才回傳成功。
+
+`mj-v8.2`
+
+`POST /v1/images/generations` · `POST /v1/images/edits` · `POST /v1/responses`
+
+`GET /v1/responses/{response_id}`
+
+```json
+{
+  "model": "mj-v8.2",
+  "prompt": "四种简洁的几何海报构图",
+  "n": 4,
+  "ratio": "1:1",
+  "image_urls": [
+    "https://example.com/reference.png"
+  ]
+}
+```
+
+{/* december-models:end */}
