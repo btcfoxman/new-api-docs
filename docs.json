@@ -79,7 +79,9 @@
                   "api-reference/en/video-generation-kling-format/create-kling-image-to-video",
                   "api-reference/en/video-generation-kling-format/create-kling-text-to-video",
                   "api-reference/en/video-generation-kling-format/kling-all-in-one-reference",
-                  "api-reference/en/video-generation-kling-format/batch-query-kling-tasks"
+                  "api-reference/en/video-generation-kling-format/batch-query-kling-tasks",
+                  "api-reference/en/video-generation-kling-format/kling-45-preview-first-last-frames",
+                  "api-reference/en/video-generation-kling-format/kling-45-preview-text-to-video"
                 ]
               },
               {
@@ -270,7 +272,9 @@
                   "api-reference/cn/视频生成kling格式/kling图生视频",
                   "api-reference/cn/视频生成kling格式/kling文生视频",
                   "api-reference/cn/视频生成kling格式/kling-全能参考",
-                  "api-reference/cn/视频生成kling格式/批量查询-kling-任务"
+                  "api-reference/cn/视频生成kling格式/批量查询-kling-任务",
+                  "api-reference/cn/视频生成kling格式/kling-45-preview-first-last-frames",
+                  "api-reference/cn/视频生成kling格式/kling-45-preview-text-to-video"
                 ]
               },
               {
@@ -478,7 +482,9 @@
                   "api-reference/zh-tw/影片生成kling格式/kling-圖生影片",
                   "api-reference/zh-tw/影片生成kling格式/kling-文生影片",
                   "api-reference/zh-tw/影片生成kling格式/kling-全能參考",
-                  "api-reference/zh-tw/影片生成kling格式/批量查詢-kling-任務"
+                  "api-reference/zh-tw/影片生成kling格式/批量查詢-kling-任務",
+                  "api-reference/zh-tw/影片生成kling格式/kling-45-preview-first-last-frames",
+                  "api-reference/zh-tw/影片生成kling格式/kling-45-preview-text-to-video"
                 ]
               },
               {
@@ -632,7 +638,9 @@
                   "api-reference/fr/format-de-génération-vidéo-kling/kling-image-vers-vidéo",
                   "api-reference/fr/format-de-génération-vidéo-kling/kling-génération-de-vidéo-à-partir-de-texte",
                   "api-reference/fr/format-de-génération-vidéo-kling/kling-référence-complète",
-                  "api-reference/fr/format-de-génération-vidéo-kling/interroger-par-lot-les-tâches-kling"
+                  "api-reference/fr/format-de-génération-vidéo-kling/interroger-par-lot-les-tâches-kling",
+                  "api-reference/fr/format-de-génération-vidéo-kling/kling-45-preview-first-last-frames",
+                  "api-reference/fr/format-de-génération-vidéo-kling/kling-45-preview-text-to-video"
                 ]
               },
               {
@@ -847,7 +855,9 @@
                   "api-reference/ja/動画生成kling形式/kling-イメージから動画生成",
                   "api-reference/ja/動画生成kling形式/kling-テキストから動画を生成",
                   "api-reference/ja/動画生成kling形式/kling-オールインワンリファレンス",
-                  "api-reference/ja/動画生成kling形式/kling-タスクを一括照会"
+                  "api-reference/ja/動画生成kling形式/kling-タスクを一括照会",
+                  "api-reference/ja/動画生成kling形式/kling-45-preview-first-last-frames",
+                  "api-reference/ja/動画生成kling形式/kling-45-preview-text-to-video"
                 ]
               },
               {
@@ -1073,7 +1083,9 @@
                   "api-reference/ru/форматkling-генерации-видео/kling-генерация-видео-по-изображению",
                   "api-reference/ru/форматkling-генерации-видео/kling-генерация-видео-по-тексту",
                   "api-reference/ru/форматkling-генерации-видео/kling-универсальный-справочник",
-                  "api-reference/ru/форматkling-генерации-видео/пакетный-запрос-задач-kling"
+                  "api-reference/ru/форматkling-генерации-видео/пакетный-запрос-задач-kling",
+                  "api-reference/ru/форматkling-генерации-видео/kling-45-preview-first-last-frames",
+                  "api-reference/ru/форматkling-генерации-видео/kling-45-preview-text-to-video"
                 ]
               }
             ]
@@ -1264,7 +1276,9 @@
                   "api-reference/vi/định-dạngkling-tạo-video/kling-chuyển-hình-ảnh-thành-video",
                   "api-reference/vi/định-dạngkling-tạo-video/kling-tạo-video-từ-văn-bản",
                   "api-reference/vi/định-dạngkling-tạo-video/kling-tham-khảo-toàn-diện",
-                  "api-reference/vi/định-dạngkling-tạo-video/truy-vấn-hàng-loạt-các-tác-vụ-kling"
+                  "api-reference/vi/định-dạngkling-tạo-video/truy-vấn-hàng-loạt-các-tác-vụ-kling",
+                  "api-reference/vi/định-dạngkling-tạo-video/kling-45-preview-first-last-frames",
+                  "api-reference/vi/định-dạngkling-tạo-video/kling-45-preview-text-to-video"
                 ]
               }
             ]
