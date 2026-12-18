@@ -170,3 +170,32 @@ Seedance 2.6 は 720p・1080p・4K、Flash は 720p・1080p。基本名は 720p 
 ```
 
 {/* sd26:end */}
+
+{/* muse2:start */}
+
+### Muse Video 2
+
+Muse Video 2 は 720p 固定、出力は整数の 4～30 秒です。テキストと全能参照に対応し、画像 20・動画 5・音声 5、合計 30 件まで。参照動画は各 4 秒以上、合計 30 秒以内。比率は 16:9、9:16、4:3、3:4、1:1、21:9。プロンプトは 32,000 文字以内。mode 省略時も素材は参照のままです。開始・終了フレーム、編集、延長には非対応。1 タスクにつき動画 1 件。input_video_seconds は見積もりで、サーバー検証済み参照動画時間を出力と同単価で精算します。OpenAI/Sora と Ark の作成・照会に対応。
+
+`muse-video-2`
+
+`POST /v1/videos` · `POST /api/v3/contents/generations/tasks`
+
+`GET /v1/videos/{task_id}` · `GET /api/v3/contents/generations/tasks/{task_id}`
+
+```json
+{
+  "model": "muse-video-2",
+  "duration": 4,
+  "resolution": "720p",
+  "content": [
+    {
+      "type": "text",
+      "text": "Colorful blocks rotating in soft light"
+    }
+  ],
+  "ratio": "16:9"
+}
+```
+
+{/* muse2:end */}
