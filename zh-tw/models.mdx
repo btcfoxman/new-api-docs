@@ -360,3 +360,17 @@ HappyHorse / Wan 官方格式亦支援以上三個 HappyWan 模型：以 `POST /
 `GET /v1/responses/{response_id}`
 
 {/* december-models:end */}
+
+{/* sd26:start */}
+
+### Seedance 2.6 / Flash
+
+Seedance 2.6：720p、1080p、4K；Flash：720p、1080p。基礎名稱為 720p，resolution 不可覆蓋固定型號。輸出為 4–30 秒整數。未傳 mode 時素材採全能參考，一或兩張圖片不會自動視為首尾幀。明確指定 i2v 使用一張首幀；i2v_first_last 使用兩張首尾幀，不可混入其他素材。普通版上限 30 圖、10 影片、10 音訊；Flash 為 10 圖、5 影片、5 音訊，支援純音訊參考。每段影片或音訊 2–30 秒，同類合計不超過 30 秒。提示詞建議上限 15,000 字元。input_video_seconds 僅為估計；按伺服器核驗的輸入與輸出時長同價計費。支援 OpenAI/Sora 和 Ark。
+
+`sd-2-6`, `sd-2-6-1080p`, `sd-2-6-4k`, `sd-2-6-flash`, `sd-2-6-flash-1080p`
+
+`POST /v1/videos` · `POST /api/v3/contents/generations/tasks`
+
+`GET /v1/videos/{task_id}` · `GET /api/v3/contents/generations/tasks/{task_id}`
+
+{/* sd26:end */}

@@ -360,3 +360,17 @@ Vidu Q4：`vidu-q4` は 720p 固定、`vidu-q4-540p` は 540p 固定で、3～16
 `GET /v1/responses/{response_id}`
 
 {/* december-models:end */}
+
+{/* sd26:start */}
+
+### Seedance 2.6 / Flash
+
+Seedance 2.6 は 720p・1080p・4K、Flash は 720p・1080p。基本名は 720p で、固定解像度は変更できません。出力は整数の 4～30 秒。mode 省略時は全能参照で、画像 1～2 枚を自動的に開始・終了フレームへ変換しません。i2v は開始画像 1 枚、i2v_first_last は開始・終了画像 2 枚で、他の素材は併用不可。通常版は画像 30・動画 10・音声 10、Flash は画像 10・動画 5・音声 5 まで。音声のみの参照に対応。動画・音声は各 2～30 秒、種類ごとの合計は 30 秒まで。プロンプトは 15,000 文字以内を推奨。input_video_seconds は見積もりで、サーバーが検証した入力・出力時間を同じ秒単価で精算します。OpenAI/Sora と Ark に対応。
+
+`sd-2-6`, `sd-2-6-1080p`, `sd-2-6-4k`, `sd-2-6-flash`, `sd-2-6-flash-1080p`
+
+`POST /v1/videos` · `POST /api/v3/contents/generations/tasks`
+
+`GET /v1/videos/{task_id}` · `GET /api/v3/contents/generations/tasks/{task_id}`
+
+{/* sd26:end */}

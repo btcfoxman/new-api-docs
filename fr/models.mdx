@@ -360,3 +360,17 @@ Exactement quatre images indépendantes par requête. n vaut 4 par défaut ; tou
 `GET /v1/responses/{response_id}`
 
 {/* december-models:end */}
+
+{/* sd26:start */}
+
+### Seedance 2.6 / Flash
+
+Seedance 2.6 : 720p, 1080p, 4K ; Flash : 720p, 1080p. Le nom de base sélectionne 720p ; la résolution du modèle est fixe. Sortie entière de 4 à 30 secondes. Sans mode, les médias restent des références ; une ou deux images ne deviennent pas automatiquement des images initiale/finale. i2v accepte une image initiale ; i2v_first_last une paire, sans autres médias. Standard : 30 images, 10 vidéos, 10 audios ; Flash : 10 images, 5 vidéos, 5 audios. Référence audio seule acceptée. Chaque vidéo/audio : 2–30 secondes, total par type de 30 secondes maximum. Texte conseillé : 15 000 caractères. input_video_seconds est une estimation ; la facturation utilise les durées d’entrée et de sortie vérifiées par le serveur au même tarif par seconde. OpenAI/Sora et Ark.
+
+`sd-2-6`, `sd-2-6-1080p`, `sd-2-6-4k`, `sd-2-6-flash`, `sd-2-6-flash-1080p`
+
+`POST /v1/videos` · `POST /api/v3/contents/generations/tasks`
+
+`GET /v1/videos/{task_id}` · `GET /api/v3/contents/generations/tasks/{task_id}`
+
+{/* sd26:end */}
