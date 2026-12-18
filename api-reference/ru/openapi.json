@@ -2118,7 +2118,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -2204,7 +2204,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -2290,7 +2290,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -2376,7 +2376,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -2462,7 +2462,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -7485,7 +7485,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -7571,7 +7571,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -7657,7 +7657,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -7743,7 +7743,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
@@ -7829,7 +7829,7 @@
                         "type": "number",
                         "minimum": 0,
                         "maximum": 30,
-                        "description": "仅用于预估，结算采用服务端核验值。"
+                        "description": "Только оценка; расчёт использует длительность, проверенную сервером."
                       },
                       "image_urls": {
                         "type": "array",
